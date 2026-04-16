@@ -35,6 +35,11 @@ const userSchema = new mongoose.Schema({
     default: ""
   },
 
+  profilePicture: {
+  type: String,
+  default: ""
+  },
+
   isProfileComplete: {
     type: Boolean,
     default: false
